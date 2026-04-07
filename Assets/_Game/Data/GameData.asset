@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 65388984e966b394ba4fadb23f962a0b, type: 3}
+  m_Name: GameData
+  m_EditorClassIdentifier: 
+  _quests:
+  - {fileID: 11400000, guid: 98e6ff2c8f43946408650b3c6d1b6174, type: 2}
+  - {fileID: 11400000, guid: 1d736fb225dec4a48a6872b4942f9710, type: 2}
+  - {fileID: 11400000, guid: e6ca0588f29322743b31e4d15d2b7ba8, type: 2}
+  - {fileID: 11400000, guid: 79cc8ed3e51d0264987f4605d4b700f4, type: 2}
+  - {fileID: 11400000, guid: de19b633c8b24be448f9fd95663d4df3, type: 2}
+  - {fileID: 11400000, guid: 3df322fd48b5147488895ac4fabfed27, type: 2}
+  - {fileID: 11400000, guid: a2f36f30a58157f498164e0dae4c749f, type: 2}
+  - {fileID: 11400000, guid: c6b1839a3c18ced4284cec9121b0c9e9, type: 2}
+  - {fileID: 11400000, guid: c8cfa1d7d36b3de428c6c965eb36cc35, type: 2}
+  - {fileID: 11400000, guid: 85beb3c1588732d478af658e53d15b3c, type: 2}
+  - {fileID: 11400000, guid: a9a1ee3a501d9ef4a8175485e136f7e2, type: 2}
+  - {fileID: 11400000, guid: 95dc526b83cb6e0419a56140c02c0ffd, type: 2}
+  _maxActiveQuests: 5
